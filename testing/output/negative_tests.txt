@@ -1,0 +1,33 @@
+DISH_Price_CK: price 0                               -> REJECTED (expected)
+      ERROR 3819 (HY000) at line 1: Check constraint 'DISH_Price_CK' is violated.
+DISH_Cost_CK: cost > price                           -> REJECTED (expected)
+      ERROR 3819 (HY000) at line 1: Check constraint 'DISH_Cost_CK' is violated.
+DISH_Category_CK: bad category                       -> REJECTED (expected)
+      ERROR 3819 (HY000) at line 1: Check constraint 'DISH_Category_CK' is violated.
+DISH_DishName_UQ: duplicate name                     -> REJECTED (expected)
+      ERROR 1062 (23000) at line 1: Duplicate entry 'Margherita Pizza' for key 'dish.DISH_DishName_UQ'
+TRANSACTION_LINE_PK: duplicate                       -> REJECTED (expected)
+      ERROR 1062 (23000) at line 1: Duplicate entry '1001-4' for key 'transaction_line.PRIMARY'
+TRANSACTION_LINE_DISH_FK: no dish                    -> REJECTED (expected)
+      ERROR 1452 (23000) at line 1: Cannot add or update a child row: a foreign key constraint fails (`cis3730_lucario`.`transaction_line`, CONSTRAINT `TRANSACTION_LINE_DISH_FK` FOREIGN KEY (`DishID`) REFERENCES `dish` (`DishID`))
+TRANSACTION_LINE_TRANSACTION_FK                      -> REJECTED (expected)
+      ERROR 1452 (23000) at line 1: Cannot add or update a child row: a foreign key constraint fails (`cis3730_lucario`.`transaction_line`, CONSTRAINT `TRANSACTION_LINE_TRANSACTION_FK` FOREIGN KEY (`TransactionID`) REFERENCES `transaction` (`TransactionID`))
+TRANSACTION_LINE_Qty_CK: qty 0                       -> REJECTED (expected)
+      ERROR 3819 (HY000) at line 1: Check constraint 'TRANSACTION_LINE_Qty_CK' is violated.
+TRANSACTION_LINE_Subtotal_CK: -1                     -> REJECTED (expected)
+      ERROR 3819 (HY000) at line 1: Check constraint 'TRANSACTION_LINE_Subtotal_CK' is violated.
+DELETE parent DISH with lines                        -> REJECTED (expected)
+      ERROR 1451 (23000) at line 1: Cannot delete or update a parent row: a foreign key constraint fails (`cis3730_lucario`.`recipe`, CONSTRAINT `RECIPE_DISH_FK` FOREIGN KEY (`DishID`) REFERENCES `dish` (`DishID`))
+NOT NULL: DishName missing                           -> REJECTED (expected)
+      ERROR 1364 (HY000) at line 1: Field 'DishName' doesn't have a default value
+DEFAULTs applied (should SUCCEED, then rolled back)  -> ACCEPTED
+      +--------+--------------+------------+
+      | DishID | MenuCategory | CostToMake |
+      +--------+--------------+------------+
+      |     99 | Entree       |       0.00 |
+      +--------+--------------+------------+
+dish_rows
+15
+line_rows
+84
+

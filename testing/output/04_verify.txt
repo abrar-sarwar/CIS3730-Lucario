@@ -1,0 +1,80 @@
++---------+--------------------------------------------------------+-----------+--------+--------+
+| CheckNo | CheckName                                              | Expected  | Actual | Status |
++---------+--------------------------------------------------------+-----------+--------+--------+
+|       1 | All eight tables exist                                 | 8         | 8      | PASS   |
+|       2 | All tables use InnoDB                                  | 8         | 8      | PASS   |
+|       3 | VENDOR rows >= 10                                      | >=10      | 10     | PASS   |
+|       4 | INGREDIENT rows >= 20                                  | >=20      | 33     | PASS   |
+|       5 | PERISHABLE_INGREDIENT rows >= 10                       | >=10      | 17     | PASS   |
+|       6 | DRY_GOOD rows >= 10                                    | >=10      | 16     | PASS   |
+|       7 | DISH rows >= 12                                        | >=12      | 15     | PASS   |
+|       8 | RECIPE rows >= 30                                      | >=30      | 65     | PASS   |
+|       9 | TRANSACTION rows >= 24                                 | >=24      | 27     | PASS   |
+|      10 | TRANSACTION_LINE rows >= 40                            | >=40      | 84     | PASS   |
+|      11 | FK orphans: INGREDIENT.VendorID                        | 0         | 0      | PASS   |
+|      12 | FK orphans: PERISHABLE_INGREDIENT.IngredientID         | 0         | 0      | PASS   |
+|      13 | FK orphans: DRY_GOOD.IngredientID                      | 0         | 0      | PASS   |
+|      14 | FK orphans: RECIPE.DishID / IngredientID               | 0         | 0      | PASS   |
+|      15 | FK orphans: TRANSACTION_LINE.TransactionID / DishID    | 0         | 0      | PASS   |
+|      16 | Duplicate PKs in composite-key tables                  | 0         | 0      | PASS   |
+|      17 | Ingredients in NO subtype (total specialization)       | 0         | 0      | PASS   |
+|      18 | Ingredients in BOTH subtypes (disjointness)            | 0         | 0      | PASS   |
+|      19 | Transactions with zero lines (mandatory participation) | 0         | 0      | PASS   |
+|      20 | Dishes with zero recipe rows (mandatory participation) | 0         | 0      | PASS   |
+|      21 | LineSubtotal <> QuantitySold * StandardPrice           | 0         | 0      | PASS   |
+|      22 | TotalAmount <> SUM(LineSubtotal)                       | 0         | 0      | PASS   |
+|      23 | Transactions span >= 3 distinct months                 | >=3       | 3      | PASS   |
+|      24 | Q7: never-ordered dishes >= 2                          | >=2       | 3      | PASS   |
+|      25 | Q8: daily ingredient-consumption rows > 0              | >0        | 309    | PASS   |
+|      26 | Q8: join does not multiply rows (SUM qty = raw qty)    | 0         | 0.000  | PASS   |
+|      27 | Q10: highest total > lowest total                      | max > min | 31 > 2 | PASS   |
+|      28 | Q3: perishables expiring within 7 days (stock > 0) > 0 | >0        | 8      | PASS   |
+|      29 | Session sql_mode includes STRICT_TRANS_TABLES          | yes       | yes    | PASS   |
+|      30 | Session sql_mode includes ONLY_FULL_GROUP_BY           | yes       | yes    | PASS   |
++---------+--------------------------------------------------------+-----------+--------+--------+
++-----------------------+-----------+
+| TableName             | RowCount_ |
++-----------------------+-----------+
+| VENDOR                |        10 |
+| INGREDIENT            |        33 |
+| PERISHABLE_INGREDIENT |        17 |
+| DRY_GOOD              |        16 |
+| DISH                  |        15 |
+| RECIPE                |        65 |
+| TRANSACTION           |        27 |
+| TRANSACTION_LINE      |        84 |
++-----------------------+-----------+
++-----------------------+-------------------------------------+-----------------+
+| TABLE_NAME            | CONSTRAINT_NAME                     | CONSTRAINT_TYPE |
++-----------------------+-------------------------------------+-----------------+
+| DISH                  | PRIMARY                             | PRIMARY KEY     |
+| DISH                  | DISH_DishName_UQ                    | UNIQUE          |
+| DISH                  | DISH_Category_CK                    | CHECK           |
+| DISH                  | DISH_Cost_CK                        | CHECK           |
+| DISH                  | DISH_Price_CK                       | CHECK           |
+| DRY_GOOD              | PRIMARY                             | PRIMARY KEY     |
+| DRY_GOOD              | DRY_GOOD_INGREDIENT_FK              | FOREIGN KEY     |
+| DRY_GOOD              | DRY_GOOD_BagWeight_CK               | CHECK           |
+| INGREDIENT            | PRIMARY                             | PRIMARY KEY     |
+| INGREDIENT            | INGREDIENT_VENDOR_FK                | FOREIGN KEY     |
+| INGREDIENT            | INGREDIENT_Stock_CK                 | CHECK           |
+| INGREDIENT            | INGREDIENT_Threshold_CK             | CHECK           |
+| INGREDIENT            | INGREDIENT_UnitCost_CK              | CHECK           |
+| PERISHABLE_INGREDIENT | PRIMARY                             | PRIMARY KEY     |
+| PERISHABLE_INGREDIENT | PERISHABLE_INGREDIENT_INGREDIENT_FK | FOREIGN KEY     |
+| PERISHABLE_INGREDIENT | PERISHABLE_INGREDIENT_HoldDays_CK   | CHECK           |
+| RECIPE                | PRIMARY                             | PRIMARY KEY     |
+| RECIPE                | RECIPE_DISH_FK                      | FOREIGN KEY     |
+| RECIPE                | RECIPE_INGREDIENT_FK                | FOREIGN KEY     |
+| RECIPE                | RECIPE_Qty_CK                       | CHECK           |
+| TRANSACTION           | PRIMARY                             | PRIMARY KEY     |
+| TRANSACTION           | TRANSACTION_PayType_CK              | CHECK           |
+| TRANSACTION           | TRANSACTION_Total_CK                | CHECK           |
+| TRANSACTION_LINE      | PRIMARY                             | PRIMARY KEY     |
+| TRANSACTION_LINE      | TRANSACTION_LINE_DISH_FK            | FOREIGN KEY     |
+| TRANSACTION_LINE      | TRANSACTION_LINE_TRANSACTION_FK     | FOREIGN KEY     |
+| TRANSACTION_LINE      | TRANSACTION_LINE_Qty_CK             | CHECK           |
+| TRANSACTION_LINE      | TRANSACTION_LINE_Subtotal_CK        | CHECK           |
+| VENDOR                | PRIMARY                             | PRIMARY KEY     |
+| VENDOR                | VENDOR_VendorName_UQ                | UNIQUE          |
++-----------------------+-------------------------------------+-----------------+

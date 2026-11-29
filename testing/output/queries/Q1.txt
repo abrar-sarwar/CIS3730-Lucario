@@ -1,0 +1,37 @@
++----------------------------------+--------------+-------------------------+-----------------+---------------+------------------+--------------+
+| VendorName                       | IngredientID | IngredientName          | CurrentStockQty | UnitOfMeasure | ReorderThreshold | VendorPhone  |
++----------------------------------+--------------+-------------------------+-----------------+---------------+------------------+--------------+
+| Atlanta Seafood Supply           |          114 | Atlantic Salmon Fillet  |          11.000 | lb            |            8.000 | 404-555-0119 |
+| Blue Ridge Meats                 |          115 | Chicken Breast          |          25.000 | lb            |           12.000 | 706-555-0163 |
+| Blue Ridge Meats                 |          116 | Ground Beef             |          16.000 | lb            |           10.000 | 706-555-0163 |
+| Golden Grain Mills               |          201 | All-Purpose Flour       |          80.000 | lb            |           40.000 | 678-555-0128 |
+| Golden Grain Mills               |          216 | Breadcrumbs             |          11.000 | lb            |            6.000 | 678-555-0128 |
+| Golden Grain Mills               |          207 | Granulated Sugar        |          50.000 | lb            |           20.000 | 678-555-0128 |
+| Magnolia Bakery Supply           |          208 | Cocoa Powder            |           6.000 | lb            |            4.000 | 404-555-0158 |
+| Magnolia Bakery Supply           |          209 | Dark Chocolate          |           7.000 | lb            |            5.000 | 404-555-0158 |
+| Magnolia Bakery Supply           |          210 | Ladyfinger Biscuits     |           6.000 | pkg           |            8.000 | 404-555-0158 |
+| Mediterranean Imports Co.        |          202 | Arborio Rice            |          15.000 | lb            |           10.000 | 404-555-0171 |
+| Mediterranean Imports Co.        |          206 | Canned Crushed Tomatoes |          36.000 | can           |           20.000 | 404-555-0171 |
+| Mediterranean Imports Co.        |          205 | Extra Virgin Olive Oil  |          12.000 | liter         |            6.000 | 404-555-0171 |
+| Mediterranean Imports Co.        |          203 | Fettuccine Pasta        |          30.000 | lb            |           15.000 | 404-555-0171 |
+| Mediterranean Imports Co.        |          204 | Lasagna Noodles         |           9.000 | lb            |           10.000 | 404-555-0171 |
+| Peach State Produce              |          105 | Button Mushrooms        |           8.000 | lb            |           10.000 | 404-555-0142 |
+| Peach State Produce              |          106 | Eggplant                |          12.000 | lb            |            6.000 | 404-555-0142 |
+| Peach State Produce              |          102 | Fresh Basil             |           0.000 | oz            |           12.000 | 404-555-0142 |
+| Peach State Produce              |          104 | Garlic                  |           6.000 | lb            |            5.000 | 404-555-0142 |
+| Peach State Produce              |          117 | Lemons                  |          60.000 | each          |           30.000 | 404-555-0142 |
+| Peach State Produce              |          101 | Roma Tomatoes           |          40.000 | lb            |           15.000 | 404-555-0142 |
+| Peach State Produce              |          103 | Romaine Lettuce         |          18.000 | head          |           10.000 | 404-555-0142 |
+| Piedmont Spice Traders           |          214 | Black Pepper            |          24.000 | oz            |           12.000 | 678-555-0136 |
+| Piedmont Spice Traders           |          215 | Dried Oregano           |           8.000 | oz            |            6.000 | 678-555-0136 |
+| Piedmont Spice Traders           |          213 | Kosher Salt             |          20.000 | lb            |            5.000 | 678-555-0136 |
+| Southern Dairy Cooperative       |          113 | Eggs                    |          10.000 | dozen         |            6.000 | 770-555-0187 |
+| Southern Dairy Cooperative       |          108 | Heavy Cream             |           5.000 | qt            |            8.000 | 770-555-0187 |
+| Southern Dairy Cooperative       |          111 | Mascarpone              |           4.000 | lb            |            4.000 | 770-555-0187 |
+| Southern Dairy Cooperative       |          109 | Mozzarella Cheese       |          22.000 | lb            |           10.000 | 770-555-0187 |
+| Southern Dairy Cooperative       |          110 | Parmesan Cheese         |           7.000 | lb            |            5.000 | 770-555-0187 |
+| Southern Dairy Cooperative       |          112 | Unsalted Butter         |          14.000 | lb            |            8.000 | 770-555-0187 |
+| Southern Dairy Cooperative       |          107 | Whole Milk              |           9.000 | gal           |            6.000 | 770-555-0187 |
+| Sweetwater Beverage Distributors |          212 | Black Tea Bags          |          10.000 | box           |            5.000 | 770-555-0195 |
+| Sweetwater Beverage Distributors |          211 | Ground Coffee           |           5.000 | lb            |            4.000 | 770-555-0195 |
++----------------------------------+--------------+-------------------------+-----------------+---------------+------------------+--------------+

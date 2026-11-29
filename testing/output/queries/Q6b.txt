@@ -1,0 +1,16 @@
++--------+---------------------+--------------+-----------+--------------+--------------------+
+| DishID | DishName            | MenuCategory | UnitsSold | TotalRevenue | TicketsAppearingOn |
++--------+---------------------+--------------+-----------+--------------+--------------------+
+|      4 | Margherita Pizza    | Entree       |        31 |       434.00 |                 11 |
+|      5 | Chicken Alfredo     | Entree       |        11 |       192.50 |                  7 |
+|      6 | Grilled Salmon      | Entree       |         8 |       192.00 |                  5 |
+|      7 | Beef Lasagna        | Entree       |        10 |       180.00 |                  6 |
+|      1 | Garlic Bread        | Appetizer    |        14 |        91.00 |                  9 |
+|      2 | Caesar Salad        | Appetizer    |        10 |        90.00 |                  8 |
+|     11 | Chocolate Lava Cake | Dessert      |        10 |        85.00 |                  7 |
+|     10 | Tiramisu            | Dessert      |        10 |        80.00 |                  8 |
+|     13 | Fresh Lemonade      | Beverage     |        19 |        66.50 |                 11 |
+|     14 | Iced Tea            | Beverage     |        11 |        33.00 |                  8 |
+|      8 | Mushroom Risotto    | Entree       |         2 |        33.00 |                  2 |
+|      3 | Tomato Basil Soup   | Appetizer    |         2 |        15.00 |                  2 |
++--------+---------------------+--------------+-----------+--------------+--------------------+

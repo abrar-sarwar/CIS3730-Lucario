@@ -1,0 +1,7 @@
++--------+-------------------+-------------------+-----------------+
+| DishID | DishName          | TotalQuantitySold | SalesCategory   |
++--------+-------------------+-------------------+-----------------+
+|      4 | Margherita Pizza  |                31 | Highest Selling |
+|      8 | Mushroom Risotto  |                 2 | Lowest Selling  |
+|      3 | Tomato Basil Soup |                 2 | Lowest Selling  |
++--------+-------------------+-------------------+-----------------+

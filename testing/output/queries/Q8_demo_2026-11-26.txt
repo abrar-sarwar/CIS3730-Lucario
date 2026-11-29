@@ -1,0 +1,28 @@
++------------+--------------+-------------------------+---------------+---------------------+
+| SalesDate  | IngredientID | IngredientName          | UnitOfMeasure | TotalIngredientUsed |
++------------+--------------+-------------------------+---------------+---------------------+
+| 2026-11-26 |          117 | Lemons                  | each          |               6.000 |
+| 2026-11-26 |          206 | Canned Crushed Tomatoes | can           |               3.500 |
+| 2026-11-26 |          201 | All-Purpose Flour       | lb            |               3.150 |
+| 2026-11-26 |          102 | Fresh Basil             | oz            |               2.500 |
+| 2026-11-26 |          109 | Mozzarella Cheese       | lb            |               2.300 |
+| 2026-11-26 |          207 | Granulated Sugar        | lb            |               0.600 |
+| 2026-11-26 |          116 | Ground Beef             | lb            |               0.500 |
+| 2026-11-26 |          115 | Chicken Breast          | lb            |               0.400 |
+| 2026-11-26 |          203 | Fettuccine Pasta        | lb            |               0.350 |
+| 2026-11-26 |          113 | Eggs                    | dozen         |               0.340 |
+| 2026-11-26 |          204 | Lasagna Noodles         | lb            |               0.300 |
+| 2026-11-26 |          112 | Unsalted Butter         | lb            |               0.300 |
+| 2026-11-26 |          108 | Heavy Cream             | qt            |               0.250 |
+| 2026-11-26 |          210 | Ladyfinger Biscuits     | pkg           |               0.250 |
+| 2026-11-26 |          111 | Mascarpone              | lb            |               0.250 |
+| 2026-11-26 |          209 | Dark Chocolate          | lb            |               0.200 |
+| 2026-11-26 |          104 | Garlic                  | lb            |               0.130 |
+| 2026-11-26 |          215 | Dried Oregano           | oz            |               0.100 |
+| 2026-11-26 |          205 | Extra Virgin Olive Oil  | liter         |               0.100 |
+| 2026-11-26 |          110 | Parmesan Cheese         | lb            |               0.100 |
+| 2026-11-26 |          211 | Ground Coffee           | lb            |               0.050 |
+| 2026-11-26 |          212 | Black Tea Bags          | box           |               0.040 |
+| 2026-11-26 |          208 | Cocoa Powder            | lb            |               0.020 |
+| 2026-11-26 |          213 | Kosher Salt             | lb            |               0.020 |
++------------+--------------+-------------------------+---------------+---------------------+

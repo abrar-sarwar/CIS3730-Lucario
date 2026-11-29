@@ -1,0 +1,16 @@
++----------------------------------+--------------+------------------------+---------------+----------+-------------------+
+| VendorName                       | IngredientID | IngredientName         | UnitOfMeasure | UnitCost | VendorAvgUnitCost |
++----------------------------------+--------------+------------------------+---------------+----------+-------------------+
+| Blue Ridge Meats                 |          116 | Ground Beef            | lb            |     4.60 |              4.00 |
+| Golden Grain Mills               |          216 | Breadcrumbs            | lb            |     1.30 |              0.82 |
+| Magnolia Bakery Supply           |          209 | Dark Chocolate         | lb            |     8.90 |              5.85 |
+| Mediterranean Imports Co.        |          205 | Extra Virgin Olive Oil | liter         |     9.80 |              3.45 |
+| Peach State Produce              |          105 | Button Mushrooms       | lb            |     3.20 |              1.53 |
+| Peach State Produce              |          104 | Garlic                 | lb            |     2.80 |              1.53 |
+| Peach State Produce              |          106 | Eggplant               | lb            |     1.60 |              1.53 |
+| Piedmont Spice Traders           |          213 | Kosher Salt            | lb            |     0.90 |              0.82 |
+| Piedmont Spice Traders           |          214 | Black Pepper           | oz            |     0.85 |              0.82 |
+| Southern Dairy Cooperative       |          110 | Parmesan Cheese        | lb            |     7.80 |              4.46 |
+| Southern Dairy Cooperative       |          111 | Mascarpone             | lb            |     6.20 |              4.46 |
+| Sweetwater Beverage Distributors |          211 | Ground Coffee          | lb            |     7.50 |              5.85 |
++----------------------------------+--------------+------------------------+---------------+----------+-------------------+

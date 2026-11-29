@@ -1,0 +1,8 @@
++----------+----------------------------------+---------------------+---------------+
+| VendorID | VendorName                       | IngredientsSupplied | LowStockItems |
++----------+----------------------------------+---------------------+---------------+
+|       10 | Capital City Restaurant Depot    |                   0 |             0 |
+|        3 | Atlanta Seafood Supply           |                   1 |             0 |
+|        4 | Blue Ridge Meats                 |                   2 |             0 |
+|        7 | Sweetwater Beverage Distributors |                   2 |             0 |
++----------+----------------------------------+---------------------+---------------+

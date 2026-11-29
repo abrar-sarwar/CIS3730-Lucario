@@ -1,0 +1,10 @@
++--------------+---------------------+-----------------+------------------+-----------+---------------+----------------------------+----------------------------------+
+| IngredientID | IngredientName      | CurrentStockQty | ReorderThreshold | Shortfall | UnitOfMeasure | VendorName                 | OrderEmail                       |
++--------------+---------------------+-----------------+------------------+-----------+---------------+----------------------------+----------------------------------+
+|          102 | Fresh Basil         |           0.000 |           12.000 |    12.000 | oz            | Peach State Produce        | orders@peachstateproduce.example |
+|          108 | Heavy Cream         |           5.000 |            8.000 |     3.000 | qt            | Southern Dairy Cooperative | sales@southerndairycoop.example  |
+|          105 | Button Mushrooms    |           8.000 |           10.000 |     2.000 | lb            | Peach State Produce        | orders@peachstateproduce.example |
+|          210 | Ladyfinger Biscuits |           6.000 |            8.000 |     2.000 | pkg           | Magnolia Bakery Supply     | sam@magnoliabakerysupply.example |
+|          204 | Lasagna Noodles     |           9.000 |           10.000 |     1.000 | lb            | Mediterranean Imports Co.  | giulia@medimports.example        |
+|          111 | Mascarpone          |           4.000 |            4.000 |     0.000 | lb            | Southern Dairy Cooperative | sales@southerndairycoop.example  |
++--------------+---------------------+-----------------+------------------+-----------+---------------+----------------------------+----------------------------------+

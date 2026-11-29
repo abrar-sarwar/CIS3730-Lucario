@@ -1,0 +1,13 @@
++----------+----------------------------------+---------------------+
+| VendorID | VendorName                       | IngredientsSupplied |
++----------+----------------------------------+---------------------+
+|        1 | Peach State Produce              |                   7 |
+|        2 | Southern Dairy Cooperative       |                   7 |
+|        6 | Mediterranean Imports Co.        |                   5 |
+|        5 | Golden Grain Mills               |                   3 |
+|        9 | Magnolia Bakery Supply           |                   3 |
+|        8 | Piedmont Spice Traders           |                   3 |
+|        4 | Blue Ridge Meats                 |                   2 |
+|        7 | Sweetwater Beverage Distributors |                   2 |
+|        3 | Atlanta Seafood Supply           |                   1 |
++----------+----------------------------------+---------------------+
