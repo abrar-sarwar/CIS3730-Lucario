@@ -1,0 +1,46 @@
+# ---- Credentials & environment (never commit) ----
+.env
+.env.*
+*.env
+*.cnf
+!my.cnf.example
+.my.cnf
+credentials*.json
+secrets*
+*.pem
+*.key
+
+# ---- DBeaver / IDE state ----
+.dbeaver/
+.dbeaver-data-sources*.xml
+.metadata/
+.idea/
+.vscode/
+*.iml
+
+# ---- MySQL dumps, local data dirs, logs ----
+*.log
+*.err
+*.pid
+mysql_data/
+testing/local_mysql/
+*.dump
+*.sql.gz
+*.sql.bak
+
+# ---- Temporary / OS files ----
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+__pycache__/
+*.pyc
+node_modules/
+
+# ---- Office lock files ----
+~$*
+.~lock.*
