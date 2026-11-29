@@ -1,6 +1,6 @@
 # Presentation Script — Slides 6 & 7 (Abrar Sarwar)
 
-Target: ~2 minutes total (≈ 75 s for slide 6, ≈ 45 s for slide 7). About 300 words of speech.  
+Target: ~2 minutes total (≈ 70 s for slide 6, ≈ 50 s for slide 7). About 350 spoken words, which is two minutes at a normal presenting pace; the stage directions in italics are not spoken.  
 Before the slot: database loaded, DBeaver open on `03_queries.sql`, connection to `cis3730_lucario` tested, backup screenshots in the deck.
 
 ---
