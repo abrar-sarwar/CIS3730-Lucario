@@ -1,6 +1,7 @@
 from decimal import Decimal as D
 import sys, os
-ROOT = "/Users/oninactive/dev/Lucario"
+# Repo root = parent of the testing/ folder this script lives in (no absolute paths).
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 vendors = [
  (1,'Peach State Produce','Dana Whitlock','404-555-0142','orders@peachstateproduce.example'),
