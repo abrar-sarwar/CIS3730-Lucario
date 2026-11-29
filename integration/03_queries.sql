@@ -7,8 +7,9 @@
 --  STATUS
 --    [FINAL - Abrar Sarwar]  Q7, Q8, Q10
 --    [PROVISIONAL]           Q1-Q6, Q9, Q11 - drafted by Abrar so the whole
---                            technique list can be tested end to end; the
---                            group reviews and adopts or replaces them.
+--                            technique list can be tested end to end.
+--                            Owners who must write/own the final versions:
+--                            Maximilian Q1-Q3, Kimberly Q4/Q5/Q9, Khoi Q6/Q11.
 --
 --  Each query block lists: business question, required technique(s),
 --  the SQL, and a one-sentence manager interpretation.

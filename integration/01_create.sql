@@ -12,10 +12,13 @@
 --    [PROVISIONAL]           VENDOR, INGREDIENT, PERISHABLE_INGREDIENT,
 --                            DRY_GOOD, RECIPE, TRANSACTION
 --        Written by Abrar as test fixtures so the whole database can be
---        built and tested end to end.  Maximilian owns the official DDL
---        for these tables; replace these sections with his versions when
---        they are delivered.  Table/column names follow the Deliverable 1
---        proposal exactly so the swap should be mechanical.
+--        built and tested end to end.  Owners of the official versions:
+--          Kimberly   -> VENDOR, RECIPE
+--          Maximilian -> INGREDIENT, PERISHABLE_INGREDIENT, DRY_GOOD
+--          Khoi       -> `TRANSACTION`
+--        Each owner pastes their final block over the matching provisional
+--        block (see <name>_contribution/README.md and SCHEMA_CONTRACT.md).
+--        Table/column names follow the Deliverable 1 proposal exactly.
 --
 --  PROVISIONAL SCHEMA ADDITION FLAGGED FOR GROUP APPROVAL
 --    INGREDIENT.UnitCost  DECIMAL(8,2)  - not in the proposal, but query

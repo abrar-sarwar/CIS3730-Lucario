@@ -7,10 +7,11 @@
 --    [FINAL - Abrar Sarwar]  DISH, TRANSACTION_LINE
 --    [PROVISIONAL]           VENDOR, INGREDIENT, PERISHABLE_INGREDIENT,
 --                            DRY_GOOD, RECIPE, `TRANSACTION`
---        Provisional rows are Abrar's test fixtures; Kimberly owns the
---        official sample data.  When her rows arrive, replace the
---        provisional sections and re-key TRANSACTION_LINE.TransactionID
---        and RECIPE.DishID so every FK still resolves.
+--        Provisional rows are Abrar's test fixtures.  Owners of the
+--        official sample data: Kimberly (VENDOR, RECIPE), Maximilian
+--        (INGREDIENT and both subtypes), Khoi (`TRANSACTION`).  Each owner
+--        pastes their rows over the matching provisional block; ID ranges
+--        and cross-table dependencies are in SCHEMA_CONTRACT.md sections 4 and 7.
 --
 --  Design notes for the data set (so every query has something to find)
 --    * 10 vendors; vendor 10 supplies nothing, vendor 3 supplies one item (Q4, Q5).

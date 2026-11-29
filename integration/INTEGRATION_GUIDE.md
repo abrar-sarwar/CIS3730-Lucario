@@ -1,6 +1,6 @@
 # Integration Guide — merging teammate SQL with Abrar's work
 
-**Audience:** Kimberly (02_insert), Maximilian (01_create), Khoi (report/slides).
+**Audience:** Maximilian (INGREDIENT, PERISHABLE_INGREDIENT, DRY_GOOD; Q1–Q3), Kimberly (VENDOR, RECIPE; Q4, Q5, Q9), Khoi (`TRANSACTION`; Q6, Q11; merger and submitter). Each member's step-by-step guide is in `<name>_contribution/README.md`; the shared rules are in `SCHEMA_CONTRACT.md`.
 **Goal:** one `01_create.sql`, `02_insert.sql`, `03_queries.sql` that run cleanly, in order, on a fresh `cis3730_lucario`.
 
 ## 1. What already exists and its status
@@ -28,26 +28,30 @@ The provisional stand-ins exist only so the database could be tested end to end.
    - `DISH.MenuCategory` CHECK list: Appetizer / Entree / Side / Dessert / Beverage.
    - `UNIQUE (DishName)`.
 
-## 3. Maximilian — merging the DDL
+## 3. How each owner merges their work
 
-1. Open `integration/01_create.sql`. Replace each `[PROVISIONAL]` CREATE TABLE block with your version, keeping the block order above.
-2. Leave the two `[FINAL - Abrar Sarwar]` blocks (`DISH`, `TRANSACTION_LINE`) untouched, or copy them from `abrar_contribution/01_create_abrar.sql` (identical text).
-3. Keep the `DROP TABLE IF EXISTS` list at the top (child-to-parent order) so the script is re-runnable.
-4. Check your `TRANSACTION` table is created **before** `TRANSACTION_LINE` and that `TransactionID` is `INT`.
+Every owner does the same four things for **their own tables and queries only**:
 
-## 4. Kimberly — merging the data
+1. Write and test in `<name>_contribution/` (templates with TODOs are there).
+2. Paste each finished block over the matching `[PROVISIONAL]` block in `integration/01_create.sql`, `02_insert.sql`, `03_queries.sql`, keeping the block's position (contract §5–6 order) and changing the header to `[FINAL - <Name>]`.
+3. Rebuild from scratch (section 6 below) until `04_verify.sql` is 30/30 PASS.
+4. Open a pull request into `integration`. Khoi merges in the order Maximilian → Kimberly → Khoi → Abrar's updates.
 
-1. Open `integration/02_insert.sql`. Replace each `[PROVISIONAL]` INSERT block with your rows, in the same table order.
-2. Abrar's `TRANSACTION_LINE` rows reference `TransactionID` **1001–1027** and `DishID` **1–15**, and each ticket's `TotalAmount` must equal the sum of its lines. Two options:
-   - **Easiest:** use the 27 provisional `TRANSACTION` rows as your `TRANSACTION` data (they are at the bottom of `abrar_contribution/02_insert_abrar.sql`, commented out) and build the rest of your data around them; or
-   - Keep your own tickets and tell Abrar the ID → date/total mapping; the lines get re-keyed by regenerating them (`testing/generate_insert_data.py` holds the line definitions).
-3. `RECIPE` rows must reference `DishID` 1–15 (the dish list is in the DISH block) and every one of the 15 dishes needs at least one recipe row, or check 20 fails and Q8 under-reports.
-4. Keep at least: 10 vendors (one supplying nothing helps Q5), 20 ingredients split across both subtypes, some ingredients at/below their reorder threshold (Q2), some perishables expiring within 7 days of the demo date (Q3).
+| Owner | Blocks they replace | Dependencies to respect |
+|---|---|---|
+| Maximilian | INGREDIENT, PERISHABLE_INGREDIENT, DRY_GOOD (DDL + data); Q1–Q3 | VendorIDs must exist in Kimberly's VENDOR; IngredientIDs agreed with Kimberly (RECIPE); `UnitCost` Decision 1 |
+| Kimberly | VENDOR, RECIPE (DDL + data); Q4, Q5, Q9 | RECIPE needs DishID 1–15 (all present) and Maximilian's IngredientIDs; Q9 depends on Decision 1 |
+| Khoi | `TRANSACTION` (DDL + data); Q6a, Q6b, Q11 | TransactionIDs 1001–1027 with totals equal to Abrar's line sums (table in `khoi_contribution/README.md`) |
+| Abrar | DISH, TRANSACTION_LINE; Q7, Q8, Q10 — already final | re-runs verify after each merge |
 
-## 5. Queries (Abrar) and report (Khoi)
+## 4. Queries lead and report assembly
 
-- After the schema and data are final, Abrar re-runs Q1–Q11, updates the draft queries if the data changed the answers, and re-captures screenshots.
-- Khoi takes `integration/technique_coverage.md` for the "technique demonstrated" labels and `abrar_contribution/report_contribution.md` for Q7/Q8/Q10 sections.
+- After all schema/data PRs are merged, Abrar re-runs Q1–Q11 and refreshes `technique_coverage.md`; owners re-capture screenshots if their results changed.
+- Khoi assembles the report (`khoi_contribution/report_assembly.md`), using each owner's query sections and `abrar_contribution/report_contribution.md` for Q7/Q8/Q10.
+
+## 5. Final merge to `main`
+
+Khoi merges `integration` → `main` only when: no `[PROVISIONAL]`/`TODO` text remains in the three scripts, two people have rebuilt from scratch with zero errors, and `04_verify.sql` is 30/30. The provisional fixtures never reach `main` as fixtures — they are replaced, not promoted.
 
 ## 6. The merge test everyone runs before approving a pull request
 
